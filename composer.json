@@ -1,8 +1,19 @@
 {
   "name": "skinsmoney/skinsmoney",
-  "description": "description",
+  "description": "PHP SDK for the SkinsMoney API: accept CS2 skin deposits and buy CS2 skins",
+  "keywords": [
+    "cs2",
+    "counter-strike-2",
+    "steam",
+    "skins",
+    "payments",
+    "skin-deposit",
+    "api",
+    "sdk"
+  ],
+  "homepage": "https://skinsmoney.gg/en/cs2-skin-deposit-api",
   "type": "library",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "license": "MIT",
   "minimum-stability": "stable",
   "authors": [
@@ -20,5 +31,10 @@
     "psr-4": {
       "SkinsMoney\\": "src/"
     }
+  },
+  "support": {
+    "docs": "https://doc.skinsmoney.gg",
+    "issues": "https://github.com/SkinsMoney/SkinsMoney-API-php/issues",
+    "source": "https://github.com/SkinsMoney/SkinsMoney-API-php"
   }
 }
